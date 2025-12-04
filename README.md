@@ -14,21 +14,32 @@ La aplicación está organizada por funcionalidades:
 
 src/
 ├─ auth/
+
 │ ├─ components/ # Componentes reutilizables de autenticación
+
 │ ├─ pages/ # LoginPage, RegisterPage
+
 │ ├─ actions/ # Funciones que llaman al backend usando Axios
+
 │ └─ hooks/ # Hooks personalizados (useQuery, useMutation) que usan las actions
+
 ├─ todos/
+
 │ ├─ components/ # Componentes reutilizables de tareas
+
 │ ├─ pages/ # TodoListsPage, TodoItemsPage, TodoListSharePage
+
 │ ├─ actions/ # Funciones que llaman al backend usando Axios
+
 │ └─ hooks/ # useQuery y useMutation para tareas, usando actions
+
 ├─ layouts/ # MainLayout, TodosLayout
+
 ├─ app.router.tsx # Definición de rutas con createBrowserRouter o createHashRouter
+
 └─ main.jsx # Punto de entrada de la aplicación
 
-markdown
-Copia el codi
+
 
 - Los `actions` encapsulan todas las llamadas al backend usando Axios.
 - Los `hooks` utilizan las actions para exponer `useQuery` y `useMutation` de manera modular.
