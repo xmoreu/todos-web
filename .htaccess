@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /termostato-v1/cliente/
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /react/todos-web/index.html [L]
