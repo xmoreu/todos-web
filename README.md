@@ -1,5 +1,8 @@
 
 
+
+
+
 # Todo App - Proyecto React
 
 Este proyecto es una aplicación web de gestión de tareas (ToDos) desarrollada con **React**, **Vite**, **React Router** y **React Query**, diseñada para ofrecer una experiencia similar a la de una aplicación móvil. La aplicación permite a los usuarios registrarse, iniciar sesión y gestionar listas de tareas de manera sencilla.
@@ -73,6 +76,9 @@ El proyecto requiere un backend que gestione usuarios y tareas. El repositorio d
 [Repositorio del Backend](https://github.com/usuario/backend-todos)
 
 Es necesario seguir los pasos de instalación y ejecución que se indican en ese repositorio antes de ejecutar la aplicación frontend. El backend expone las APIs que consumen las actions del frontend.
+
+
+## NOTA : En este proyecto no obstante, no hace falta arrancar ningún backend porque en el .env ya lleva la dirección donde se aloja el backend
 
 ---
 
